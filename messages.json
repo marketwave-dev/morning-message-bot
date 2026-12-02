@@ -1,6 +1,5 @@
 {
   "_help": "time = Central time (HH:MM) the message goes out, Mon-Fri. Set enabled to false to pause a message. In 'mentions', paste Discord IDs so #channels and @users become clickable / ping (leave \"\" to keep plain text).",
-
   "mentions": {
     "#wave-rule": "",
     "#trading-education": "",
@@ -10,7 +9,6 @@
     "#option-wave": "",
     "@OceanNavigator123": ""
   },
-
   "messages": [
     {
       "time": "07:00",
@@ -20,7 +18,7 @@
         {
           "title": "Trading Chat Rules & Community Guidelines",
           "color": 15844367,
-          "description": "@everyone\n\nTo keep our community productive, respectful, and valuable for everyone, please follow these guidelines:\n\n1️⃣ **Respect First — Always**\nTreat every member with respect. No negativity, personal attacks, or dismissive behavior will be tolerated. We're here to learn and grow together.\n\n2️⃣ **Ask Questions Freely**\nThere are no \"dumb\" questions. If you're unsure about something, ask — that's how you improve.\n\n3️⃣ **Use the Help Channel Properly**\nIf you need help, please tag Ocean and admins in this channel. This ensures your question gets seen and addressed quickly.\n\n4️⃣ **1-on-1 Support with Admins**\nIf your question requires more detailed guidance, reach us on the help-reef channel and we may pull you into a private 1-on-1 chat with an admin to walk through it properly.\n\n5️⃣ **Stay On Topic**\nKeep conversations focused on trading, market insights, and learning. Avoid unnecessary spam or unrelated discussions.\n\n6️⃣ **Support Each Other**\nHelp others when you can. A strong community is built when everyone contributes. Let's keep this space positive, focused, and valuable for all."
+          "description": "@everyone\n\nTo keep our community productive, respectful, and valuable for everyone, please follow these guidelines:\n\n1️⃣ **Respect First — Always**\nTreat every member with respect. No negativity, personal attacks, or dismissive behavior will be tolerated. We're here to learn and grow together.\n\n2️⃣ **Ask Questions Freely**\nThere are no \"dumb\" questions. If you're unsure about something, ask — that's how you improve.\n\n3️⃣ **Use the Help Channel Properly**\nIf you need help, please tag Ocean and admins in this channel. This ensures your question gets seen and addressed quickly.\n\n4️⃣ **1-on-1 Support with Admins**\nWe have a **1-on-1-with-admins** channel that is visible to Elite members. Click the **Talk to an Admin** button to open a ticket with the admins, and you can chat with us there.\n\n5️⃣ **Stay On Topic**\nKeep conversations focused on trading, market insights, and learning. Avoid unnecessary spam or unrelated discussions.\n\n6️⃣ **Support Each Other**\nHelp others when you can. A strong community is built when everyone contributes. Let's keep this space positive, focused, and valuable for all."
         }
       ]
     },
@@ -39,12 +37,12 @@
     {
       "time": "07:00",
       "enabled": true,
-      "content": "",
+      "content": "@everyone",
       "embeds": [
         {
           "title": "Welcome to Market Wave! 🌊",
           "color": 3447003,
-          "description": "We're stoked to have you here. Before you jump into the live alerts or take a single trade, do yourself a favor and knock out this quick onboarding checklist so you understand how we operate and protect your capital:\n\n**1.** #wave-rule — Read the community guidelines and server rules so everything runs smoothly.\n\n**2.** #trading-education — Review our core framework, chart setups, and how we read price action.\n\n**3.** #risk-management — **Do not skip this.** Learn our position sizing, stop-loss rules, and how to survive choppy markets.\n\n**4.** #trading-glossary — Get familiar with the terminology and shorthand we use in live chat so you never feel lost.\n\nTake your time going through these channels first—the market isn't going anywhere, and preparation is what separates consistent traders from gamblers. Once you're caught up, drop a message in general chat and say hello!\n\n**— Market Wave Admins**"
+          "description": "@everyone\n\nWe're stoked to have you here. Before you jump into the live alerts or take a single trade, do yourself a favor and knock out this quick onboarding checklist so you understand how we operate and protect your capital:\n\n**1.** #wave-rule — Read the community guidelines and server rules so everything runs smoothly.\n\n**2.** #trading-education — Review our core framework, chart setups, and how we read price action.\n\n**3.** #risk-management — **Do not skip this.** Learn our position sizing, stop-loss rules, and how to survive choppy markets.\n\n**4.** #trading-glossary — Get familiar with the terminology and shorthand we use in live chat so you never feel lost.\n\nTake your time going through these channels first—the market isn't going anywhere, and preparation is what separates consistent traders from gamblers. Once you're caught up, drop a message in general chat and say hello!\n\n**— Market Wave Admins**"
         }
       ]
     },
