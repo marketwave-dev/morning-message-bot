@@ -1,0 +1,33 @@
+name: Morning Message
+
+on:
+  schedule:
+    # Each Central-time slot is listed at two UTC hours (CST and CDT).
+    # bot.py only posts on the run that matches the real Central time.
+    - cron: "0 12,13 * * 1-5"   # 7:00 AM Central
+    - cron: "5 13,14 * * 1-5"   # 8:05 AM Central
+  workflow_dispatch:   # "Run workflow" button for manual tests
+    inputs:
+      slot:
+        description: "Which messages to post right now"
+        type: choice
+        options: ["all", "07:00", "08:05"]
+        default: "all"
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send messages
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
+          SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '0 12,13 * * 1-5' && '07:00' || '08:05') }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: python bot.py
